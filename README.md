@@ -1,4 +1,4 @@
-# Plano de Vida
+# Painel Pessoal
 
 Um painel pessoal que reúne agenda, metas, saúde e finanças no mesmo lugar, ligado à sua Google Agenda ou ao seu Outlook. Ele fica na sua conta do Claude e funciona no computador e no celular.
 
@@ -17,11 +17,11 @@ A montagem usa uma parte considerável do limite do plano Pro. Prefira começar 
 ## Como montar o seu
 
 1. Abra o aplicativo do Claude no computador e entre na aba **Code**.
-2. Escolha uma pasta vazia, por exemplo "Plano de Vida".
+2. Escolha uma pasta vazia, por exemplo "Painel Pessoal".
 3. Cole esta frase:
 
 ```text
-Quero montar o meu Plano de Vida. Baixe os arquivos de https://github.com/danielvercezi/plano-de-vida, leia o GUIA-DO-CLAUDE.md e siga o passo a passo: faça o questionário comigo, preencha o painel e publique na minha conta, só para mim.
+Quero montar o meu Painel Pessoal. Baixe os arquivos de https://github.com/danielvercezi/painel-pessoal, leia o GUIA-DO-CLAUDE.md e siga o passo a passo: faça o questionário comigo, preencha o painel e publique na minha conta, só para mim.
 ```
 
 4. Responda ao questionário. São seis blocos, e qualquer pergunta pode ser pulada. Para pensar com calma, leia antes o [questionário](QUESTIONARIO.md).
@@ -68,6 +68,6 @@ Na primeira abertura, o Claude pede a sua permissão para usar a agenda.
 
 | Arquivo | Para que serve |
 |---|---|
-| `plano-de-vida.html` | O painel pronto, com dados de exemplo |
+| `painel-pessoal.html` | O painel pronto, com dados de exemplo |
 | `GUIA-DO-CLAUDE.md` | O passo a passo que o Claude segue |
 | `QUESTIONARIO.md` | As perguntas, para ler ou responder antes |

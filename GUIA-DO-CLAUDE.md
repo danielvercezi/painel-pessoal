@@ -1,6 +1,6 @@
 # Guia do Claude
 
-Este guia é para o Claude que vai montar o Plano de Vida de uma pessoa. O painel já está pronto em `plano-de-vida.html`. O trabalho é perguntar, preencher **um bloco de dados** e publicar na conta dela. Não redesenhe, não resuma e não reescreva o painel: todos recebem o mesmo.
+Este guia é para o Claude que vai montar o Painel Pessoal de uma pessoa. O painel já está pronto em `painel-pessoal.html`. O trabalho é perguntar, preencher **um bloco de dados** e publicar na conta dela. Não redesenhe, não resuma e não reescreva o painel: todos recebem o mesmo.
 
 Fale em português, com frases curtas e sem termos técnicos. A pessoa não precisa saber programar.
 
@@ -14,7 +14,7 @@ Confirme e avise, em uma mensagem só:
 - **Agenda, se ela quiser ligar:** a conexão é feita por ela em https://claude.ai/customize/connectors. Google Agenda aparece como **Google Calendar**; Outlook, como **Microsoft 365**. Nunca peça senha nem código de acesso.
 - **Privacidade:** o painel nasce privado. As respostas ficam escritas dentro da página, portanto quem receber o link compartilhado poderá vê-las.
 
-Baixe `plano-de-vida.html`, `QUESTIONARIO.md` e este guia para uma pasta da pessoa. Trabalhe numa cópia chamada `meu-plano-de-vida.html`.
+Baixe `painel-pessoal.html`, `QUESTIONARIO.md` e este guia para uma pasta da pessoa. Trabalhe numa cópia chamada `meu-painel-pessoal.html`.
 
 ## 2. Questionário
 
@@ -90,7 +90,7 @@ Essas opções podem ser combinadas no mesmo ITEM. O nome dos grupos é livre.
 
 ## 4. Conferir
 
-1. Abra `meu-plano-de-vida.html` no navegador do aplicativo.
+1. Abra `meu-painel-pessoal.html` no navegador do aplicativo.
 2. Se aparecer **"Falta acertar o preenchimento"**, corrija os campos indicados e abra de novo.
 3. Passe por Hoje, Mês, Plano, Saúde e Finanças. Confira se as respostas estão lá e se nenhuma área respondida mostra "Dados de exemplo".
 
@@ -99,7 +99,7 @@ Fora do Claude, a agenda não aparece e os dados ficam só no aparelho. É o esp
 ## 5. Publicar
 
 1. Leia o arquivo inteiro, em partes, antes de publicar. Você está publicando em nome da pessoa e precisa saber o que há nele.
-2. Publique `meu-plano-de-vida.html` como **artifact privado**, com o título "Plano de Vida".
+2. Publique `meu-painel-pessoal.html` como **artifact privado**, com o título "Painel Pessoal".
 3. Declare exatamente estas capacidades, com a ferramenta que a sua sessão oferece para isso:
 
 Sem agenda:

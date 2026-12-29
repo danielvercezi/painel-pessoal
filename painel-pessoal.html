@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Plano de Vida</title>
+<title>Painel Pessoal</title>
 <meta name="claude:search" content="Painel pessoal com cinco abas. Hoje reúne agenda do dia, água, treino, atividades e livros. Mês mostra o calendário ligado à Google Agenda ou ao Outlook, por ano, mês ou semana. Plano guarda missão, valores, roda da vida e metas do ano, de 5 e de 10 anos. Saúde acompanha treino, água, peso, medidas e metas com prazo. Finanças traz receitas, dívidas, despesas e investimentos mês a mês, com fórmulas.">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#0A0A0B">
@@ -1101,7 +1101,7 @@ td #ci{position:absolute;top:0;right:0;height:100%;text-align:right}
 </style>
 </head>
 <body>
-<div id="topo"><div class="mk">Plano <span>de Vida</span></div><nav id="nav" aria-label="Menu"></nav><div class="dir"><div><span id="hora"></span><span id="saved">Salva sozinho</span></div><button id="gear" data-a="ir:ajustes" aria-label="Ajustes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg></button></div></div>
+<div id="topo"><div class="mk">Painel <span>Pessoal</span></div><nav id="nav" aria-label="Menu"></nav><div class="dir"><div><span id="hora"></span><span id="saved">Salva sozinho</span></div><button id="gear" data-a="ir:ajustes" aria-label="Ajustes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg></button></div></div>
 <main>
 <div id="faixa" role="status" hidden></div>
 <div class="view" id="v-hoje"></div>
@@ -2800,7 +2800,7 @@ async function bkSalva() {
   const dados = Object.fromEntries(Object.entries(COFRES).filter(([, c]) => c.v).map(([k, c]) => [k, c.v])), d = new Date();
   if (!Object.keys(dados).length) return bkV('Ainda não há o que salvar: nada foi mudado no painel.');
   if (!bkW) return bkV('Para salvar o backup, abra o painel dentro do Claude.');
-  const nome = `Plano de Vida ${iso(d)} ${hm(d.getHours() * 60 + d.getMinutes()).replace(':', 'h')}.json`; bkV('Salvando');
+  const nome = `Painel Pessoal ${iso(d)} ${hm(d.getHours() * 60 + d.getMinutes()).replace(':', 'h')}.json`; bkV('Salvando');
   try { await bkW.save({filename:nome, data:JSON.stringify({plano_de_vida:1, salvo:d.toISOString(), dados}, null, 1)}); bkV('Baixado: ' + nome); }
   catch (e) { bkV(e?.code == 'declined' ? 'Backup cancelado.' : 'Não salvou. Tente de novo.'); }
 }
@@ -2809,7 +2809,7 @@ const inerte = (v, k) => k == 'S' || k == 'notas' || k == 'financas' ? v : typeo
 async function bkLe(f) {
   bkR = null;
   try { const o = JSON.parse(await f.text()); if (!o.plano_de_vida || !o.dados) throw 0; bkR = inerte(o.dados); bkV(`Backup de ${new Date(o.salvo).toLocaleString('pt-BR', {dateStyle:'short', timeStyle:'short'})}. Ele substitui o que está no painel agora.`); }
-  catch (e) { bkV('Este arquivo não é um backup do Plano de Vida.'); }
+  catch (e) { bkV('Este arquivo não é um backup do Painel Pessoal.'); }
 }
 
 /* ---------- exemplo ---------- */
@@ -2834,7 +2834,7 @@ const VS = [['hoje','Hoje','sol'],['mes','Mês','cal'],['plano','Plano','bandeir
 function vAjustes() {
   const c = P.cfg, cp = (t, k, v, tp, ex = '') => `<label class="cp">${t}<input class="in" type="${tp}" data-g="${k}" value="${h(v)}" ${ex}></label>`, oc = PLANO.fora(), pn = (i, t, b, s = '') => `<div class="pn"><header>${ic(i)}<h3>${t}</h3>${s && `<span>${s}</span>`}</header>${b}</div>`;
   q('#v-ajustes').innerHTML = `<div class="g2"><div class="co">${pn('ajuste', 'Visual', `<div class="tm">${Object.entries(TEMAS).map(([k, [n, x]]) => `<button data-a="te:${k}" class="${!c.cor && qualTema() == k ? 'on' : ''}"><i style="background:${x}"></i>${n}</button>`).join('')}</div>${cp('Outra cor', 'cor', c.cor || TEMAS[qualTema()][1], 'color')}${cp('Cantos', 'raio', c.raio, 'range', 'min="0" max="32"')}${cp('Brilho do fundo', 'brilho', c.brilho, 'range', 'min="0" max="100"')}`)}
-  ${pn('cal', 'Agenda', AG.length ? AG.map((a, i) => `<p class="dica"><b>${a.nome}</b>: ${h(gMs[a.id] || gMs.x || 'ligada.')}${i || AG.length < 2 ? '' : ' Recebe os compromissos novos.'}</p>`).join('') : '<p class="dica">Nenhuma agenda ligada. Conecte a Google Agenda ou o Outlook nas configurações do Claude, em Conectores, e peça na conversa em que o painel foi criado: “Ligue minha agenda ao Plano de Vida”.</p>')}
+  ${pn('cal', 'Agenda', AG.length ? AG.map((a, i) => `<p class="dica"><b>${a.nome}</b>: ${h(gMs[a.id] || gMs.x || 'ligada.')}${i || AG.length < 2 ? '' : ' Recebe os compromissos novos.'}</p>`).join('') : '<p class="dica">Nenhuma agenda ligada. Conecte a Google Agenda ou o Outlook nas configurações do Claude, em Conectores, e peça na conversa em que o painel foi criado: “Ligue minha agenda ao Painel Pessoal”.</p>')}
   ${pn('nota', 'Backup', `<div class="pe bkp"><button class="bt s" data-a="bk">Salvar backup</button><button class="bt s" data-a="bka">Restaurar backup</button><input type="file" id="bkf" accept=".json,application/json" hidden></div><p class="dica" role="status">${h(bkM)}</p>${bkR ? '<div class="pe bkp"><button class="bt" data-a="bkr">Substituir pelos dados do backup</button><button class="lk" data-a="bkc">Cancelar</button></div>' : ''}`)}</div>
   <div class="co">${pn('halter', 'Horário do treino', cp('Segunda a sexta', 'ht', horaT('ht'), 'time') + cp('Fim de semana', 'hs', horaT('hs'), 'time') + '<p class="dica">Água, treino e metas de saúde se editam na aba Saúde.</p>')}
   ${pn('lista', 'Menu', `${VS.map(([k, n]) => `<div class="it">${k == 'hoje' ? '<i class="ck on"></i>' : ck(!c.navh.includes(k), 'nh:' + k)}${ed('nv:' + k, c.nav[k] || n, n)}</div>`).join('')}<h5>Cards da tela Hoje</h5><button class="bt s" data-a="irp">Personalizar cards</button>${oc.length ? `<h5>Abas do Plano excluídas</h5>${oc.map(t => `<button class="chip" data-a="tb:${t[0]}">+ ${h(t[1])}</button>`).join('')}` : ''}`, 'nome e o que aparece')}
