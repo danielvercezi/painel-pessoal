@@ -32,7 +32,7 @@ Quero montar o meu Painel Pessoal. Baixe os arquivos de https://github.com/danie
 | Aba | O que reúne |
 |---|---|
 | **Hoje** | Agenda do dia, água, treino, atividades e livros. Escreva "dentista terça 16h" e o compromisso vai para o dia e a hora certos |
-| **Mês** | Calendário por ano, mês ou semana. Arraste um compromisso para outro dia e a agenda muda junto |
+| **Mês** | Calendário por ano, mês ou semana, inteiro na tela do computador. Pessoal em roxo e trabalho em azul. Escreva "férias 15/03 até 29/03" e o período vira uma faixa só. Arraste um compromisso para outro dia e a agenda muda junto |
 | **Plano** | Missão, valores, roda da vida e metas do ano, de 5 e de 10 anos, cada uma com o seu plano de ação |
 | **Saúde** | Treino, cargas, água, peso e medidas. As metas avançam com o que você anota |
 | **Finanças** | Receitas, dívidas, despesas, saldo e investimentos, mês a mês, com fórmulas que se editam como em planilha |
@@ -51,8 +51,8 @@ Abra o mesmo link no **navegador** do celular, com a mesma conta do Claude. O qu
 
 ## Agendas
 
-- **Google Agenda:** o painel lê, cria, muda e exclui compromissos.
-- **Outlook pessoal ou da empresa:** usa o conector Microsoft 365. Na conta da empresa, o administrador precisa liberar. Compromissos que se repetem são criados no próprio Outlook.
+- **Google Agenda:** o painel lê, cria, muda e exclui compromissos. A cor de pessoal ou trabalho também vai para a agenda.
+- **Outlook pessoal ou da empresa:** usa o conector Microsoft 365. Na conta da empresa, o administrador precisa liberar. Compromissos que se repetem são criados no próprio Outlook. A cor de pessoal ou trabalho fica só no painel.
 - **Sem agenda:** os compromissos ficam guardados no painel.
 
 Na primeira abertura, o Claude pede a sua permissão para usar a agenda.

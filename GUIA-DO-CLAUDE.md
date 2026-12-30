@@ -132,7 +132,7 @@ Envie o link e explique:
 
 - **Computador:** abrir o link e, quando o Claude pedir, permitir o uso da agenda.
 - **Celular:** abrir o mesmo link no **navegador**, com a mesma conta do Claude. No menu do navegador, "Adicionar à tela de início" cria um atalho.
-- **Uso diário:** escrever "dentista terça 16h" em Hoje e tocar em Organizar.
+- **Uso diário:** escrever "dentista terça 16h" em Hoje e tocar em Organizar. Para vários dias, "férias 15/03 até 29/03".
 - **Mudanças:** tudo se edita no próprio painel. Não é preciso voltar ao Claude.
 - **Backup:** Ajustes, Salvar backup.
 
